@@ -24,4 +24,9 @@ All About My leet Code solved and decryption
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/saiamruth347-labs/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [2942-find-words-containing-character](https://github.com/saiamruth347-labs/LeetCode/tree/main/2942-find-words-containing-character/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2942-find-words-containing-character](https://github.com/saiamruth347-labs/LeetCode/tree/main/2942-find-words-containing-character/) | Easy |
 <!---LeetCode Topics End-->
