@@ -7,6 +7,7 @@ All About My leet Code solved and decryption
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/saiamruth347-labs/LeetCode/tree/main/0258-add-digits/) | Easy |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/saiamruth347-labs/LeetCode/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
