@@ -15,4 +15,12 @@ All About My leet Code solved and decryption
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/saiamruth347-labs/LeetCode/tree/main/0258-add-digits/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/saiamruth347-labs/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/saiamruth347-labs/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 <!---LeetCode Topics End-->
