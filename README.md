@@ -28,5 +28,6 @@ All About My leet Code solved and decryption
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2798-number-of-employees-who-met-the-target](https://github.com/saiamruth347-labs/LeetCode/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
 | [2942-find-words-containing-character](https://github.com/saiamruth347-labs/LeetCode/tree/main/2942-find-words-containing-character/) | Easy |
 <!---LeetCode Topics End-->
