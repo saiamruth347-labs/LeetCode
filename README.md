@@ -20,10 +20,12 @@ All About My leet Code solved and decryption
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/saiamruth347-labs/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/saiamruth347-labs/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/saiamruth347-labs/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/saiamruth347-labs/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2942-find-words-containing-character](https://github.com/saiamruth347-labs/LeetCode/tree/main/2942-find-words-containing-character/) | Easy |
 ## Array
@@ -31,4 +33,12 @@ All About My leet Code solved and decryption
 | ------- | ------- |
 | [2798-number-of-employees-who-met-the-target](https://github.com/saiamruth347-labs/LeetCode/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
 | [2942-find-words-containing-character](https://github.com/saiamruth347-labs/LeetCode/tree/main/2942-find-words-containing-character/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/saiamruth347-labs/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/saiamruth347-labs/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
